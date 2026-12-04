@@ -1,0 +1,305 @@
+{
+  "etl": {
+    "raw_rows": 9075,
+    "warehouse_rows": 9000,
+    "quarantined_rows": 75,
+    "quarantine_reasons": {
+      "age out of range: -3": 5,
+      "age out of range: 150": 5,
+      "arrival_hour out of range: 24": 5,
+      "wait_minutes out of range: 100000": 5,
+      "invalid triage_category: 0": 5,
+      "arrival_hour out of range: -1": 5,
+      "invalid admitted flag: 2": 5,
+      "invalid triage_category: 6": 5,
+      "wait_minutes out of range: -15": 5,
+      "invalid arrival_date: 2026-13-45": 5,
+      "duplicate attendance_id": 5,
+      "invalid chief_complaint: toothache": 5,
+      "missing value: sex": 5,
+      "invalid arrival_mode: helicopter": 5,
+      "invalid arrival_date: not-a-date": 5
+    }
+  },
+  "analytics": {
+    "total_attendances": 9000,
+    "total_breaches": 3032,
+    "overall_rate": 0.3369,
+    "by_triage": {
+      "1": {
+        "attendances": 296,
+        "breaches": 2,
+        "rate": 0.0068
+      },
+      "2": {
+        "attendances": 1506,
+        "breaches": 61,
+        "rate": 0.0405
+      },
+      "3": {
+        "attendances": 3351,
+        "breaches": 657,
+        "rate": 0.1961
+      },
+      "4": {
+        "attendances": 2724,
+        "breaches": 1482,
+        "rate": 0.5441
+      },
+      "5": {
+        "attendances": 1123,
+        "breaches": 830,
+        "rate": 0.7391
+      }
+    },
+    "riskiest_triage": {
+      "triage_category": "5",
+      "rate": 0.7391,
+      "attendances": 1123,
+      "breaches": 830
+    },
+    "by_arrival_mode": {
+      "ambulance": {
+        "attendances": 2250,
+        "breaches": 152,
+        "rate": 0.0676
+      },
+      "referral": {
+        "attendances": 1013,
+        "breaches": 274,
+        "rate": 0.2705
+      },
+      "walk_in": {
+        "attendances": 5737,
+        "breaches": 2606,
+        "rate": 0.4542
+      }
+    },
+    "riskiest_arrival_mode": {
+      "arrival_mode": "walk_in",
+      "rate": 0.4542,
+      "attendances": 5737,
+      "breaches": 2606
+    },
+    "by_chief_complaint": {
+      "abdominal": {
+        "attendances": 1480,
+        "breaches": 551,
+        "rate": 0.3723
+      },
+      "breathing": {
+        "attendances": 1128,
+        "breaches": 181,
+        "rate": 0.1605
+      },
+      "chest_pain": {
+        "attendances": 1256,
+        "breaches": 155,
+        "rate": 0.1234
+      },
+      "fever": {
+        "attendances": 1062,
+        "breaches": 430,
+        "rate": 0.4049
+      },
+      "injury": {
+        "attendances": 2147,
+        "breaches": 749,
+        "rate": 0.3489
+      },
+      "mental_health": {
+        "attendances": 734,
+        "breaches": 425,
+        "rate": 0.579
+      },
+      "other": {
+        "attendances": 1193,
+        "breaches": 541,
+        "rate": 0.4535
+      }
+    },
+    "riskiest_complaint": {
+      "chief_complaint": "mental_health",
+      "rate": 0.579,
+      "attendances": 734,
+      "breaches": 425
+    },
+    "by_age_band": {
+      "18_to_44": {
+        "attendances": 2735,
+        "breaches": 837,
+        "rate": 0.306
+      },
+      "45_to_64": {
+        "attendances": 2350,
+        "breaches": 795,
+        "rate": 0.3383
+      },
+      "65_to_84": {
+        "attendances": 1441,
+        "breaches": 579,
+        "rate": 0.4018
+      },
+      "85_plus": {
+        "attendances": 1021,
+        "breaches": 450,
+        "rate": 0.4407
+      },
+      "under_18": {
+        "attendances": 1453,
+        "breaches": 371,
+        "rate": 0.2553
+      }
+    },
+    "riskiest_age_band": {
+      "age_band": "85_plus",
+      "rate": 0.4407,
+      "attendances": 1021,
+      "breaches": 450
+    },
+    "by_time_band": {
+      "afternoon": {
+        "attendances": 3185,
+        "breaches": 975,
+        "rate": 0.3061
+      },
+      "evening": {
+        "attendances": 2129,
+        "breaches": 966,
+        "rate": 0.4537
+      },
+      "morning": {
+        "attendances": 2553,
+        "breaches": 640,
+        "rate": 0.2507
+      },
+      "night": {
+        "attendances": 1133,
+        "breaches": 451,
+        "rate": 0.3981
+      }
+    },
+    "riskiest_time_band": {
+      "time_band": "evening",
+      "rate": 0.4537,
+      "attendances": 2129,
+      "breaches": 966
+    },
+    "admissions": {
+      "admitted": 2780,
+      "not_admitted": 6220,
+      "admission_rate": 0.3089,
+      "admitted_breaches": 636
+    },
+    "median_wait_overall": 163.0,
+    "median_wait_breach": 383.5,
+    "median_wait_no_breach": 107.0
+  },
+  "model": {
+    "roc_auc": 0.8974,
+    "test_attendances": 2250,
+    "test_breaches": 758,
+    "top_decile_attendances": 225,
+    "top_decile_capture_rate": 0.2731,
+    "top_decile_captured": 207,
+    "top_features": [
+      {
+        "feature": "triage_category",
+        "importance": 0.5411
+      },
+      {
+        "feature": "chief_complaint_chest_pain",
+        "importance": 0.0965
+      },
+      {
+        "feature": "arrival_hour",
+        "importance": 0.0786
+      },
+      {
+        "feature": "arrival_mode_walk_in",
+        "importance": 0.0712
+      },
+      {
+        "feature": "age",
+        "importance": 0.0679
+      },
+      {
+        "feature": "chief_complaint_breathing",
+        "importance": 0.067
+      }
+    ],
+    "highest_risk_examples": [
+      {
+        "attendance_id": "ED-06312",
+        "chief_complaint": "mental_health",
+        "triage_category": 5,
+        "probability": 0.984,
+        "breach_4h": 1,
+        "reasons": [
+          "triage category 5, the lowest acuity group, which waits longest",
+          "arrived at 19:00 in the busy evening peak",
+          "walk-in arrival, which tends to wait longer",
+          "aged 89, and older patients wait longer",
+          "chief complaint: mental health, a group with long waits in this data"
+        ]
+      },
+      {
+        "attendance_id": "ED-08359",
+        "chief_complaint": "mental_health",
+        "triage_category": 5,
+        "probability": 0.98,
+        "breach_4h": 1,
+        "reasons": [
+          "triage category 5, the lowest acuity group, which waits longest",
+          "arrived at 20:00 in the busy evening peak",
+          "walk-in arrival, which tends to wait longer",
+          "chief complaint: mental health, a group with long waits in this data"
+        ]
+      },
+      {
+        "attendance_id": "ED-05547",
+        "chief_complaint": "mental_health",
+        "triage_category": 5,
+        "probability": 0.979,
+        "breach_4h": 1,
+        "reasons": [
+          "triage category 5, the lowest acuity group, which waits longest",
+          "arrived at 19:00 in the busy evening peak",
+          "walk-in arrival, which tends to wait longer",
+          "aged 80, and older patients wait longer",
+          "chief complaint: mental health, a group with long waits in this data"
+        ]
+      },
+      {
+        "attendance_id": "ED-02522",
+        "chief_complaint": "mental_health",
+        "triage_category": 5,
+        "probability": 0.978,
+        "breach_4h": 1,
+        "reasons": [
+          "triage category 5, the lowest acuity group, which waits longest",
+          "arrived at 22:00 during the night, when staffing is thinnest",
+          "walk-in arrival, which tends to wait longer",
+          "aged 85, and older patients wait longer",
+          "chief complaint: mental health, a group with long waits in this data"
+        ]
+      },
+      {
+        "attendance_id": "ED-01529",
+        "chief_complaint": "mental_health",
+        "triage_category": 4,
+        "probability": 0.977,
+        "breach_4h": 1,
+        "reasons": [
+          "triage category 4, a low acuity group that waits longer",
+          "arrived at 20:00 in the busy evening peak",
+          "walk-in arrival, which tends to wait longer",
+          "aged 95, and older patients wait longer",
+          "chief complaint: mental health, a group with long waits in this data"
+        ]
+      }
+    ]
+  },
+  "briefing_claims": 10,
+  "briefing_ungrounded": 0
+}
