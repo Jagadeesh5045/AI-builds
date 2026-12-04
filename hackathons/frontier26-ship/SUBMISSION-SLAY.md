@@ -24,6 +24,6 @@ Status on 4 December 2026: the CiteCheck build in this folder is complete and te
 
 **Screenshots:** TO ADD: terminal screenshots of the demo and test runs.
 
-**Source code:** TO ADD: public GitHub repository URL once created.
+**Source code:** https://github.com/Jagadeesh5045/AI-builds/tree/main/hackathons/frontier26-ship
 
 **Demonstration video:** Optional per the event page (recommended, 2 to 4 minutes): a screen recording of the demo run with narration is his to record.

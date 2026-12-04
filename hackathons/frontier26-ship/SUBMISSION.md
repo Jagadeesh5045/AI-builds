@@ -35,6 +35,6 @@ CiteCheck scores every sentence-length claim in an answer against the source chu
 
 **Tools and technologies:** Python 3.12 (standard library only), unittest. AI assistance disclosure: built with Anthropic's Muse under the entrant's direction; demo data is original synthetic text; no third-party datasets, APIs or components.
 
-**Repository link:** TO ADD once the public repository is created (placeholder).
+**Repository link:** https://github.com/Jagadeesh5045/AI-builds/tree/main/hackathons/frontier26-ship
 
 **Demo:** Run `python -m citecheck demo` for the labelled demonstration (8 of 8 claims classified as labelled on the bundled synthetic data), and `python -m unittest discover -s tests` for the 10-test suite, all passing. Full details, including limitations, are in the repository README.
