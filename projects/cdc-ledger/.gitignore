@@ -1,0 +1,5 @@
+__pycache__/
+*.db
+changes.jsonl
+report.md
+.pytest_cache/
