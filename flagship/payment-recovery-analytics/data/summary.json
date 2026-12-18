@@ -1,0 +1,14 @@
+{
+  "raw_rows": 10075,
+  "quarantined_rows": 75,
+  "clean_rows": 10000,
+  "recovered": 3640,
+  "recovery_rate_pct": 36.4,
+  "recovered_revenue_gbp": 139124.39,
+  "attempted_revenue_gbp": 388721.47,
+  "model_roc_auc": 0.687,
+  "top_decile_capture_pct": 15.82,
+  "briefing_claims_checked": 12,
+  "ungrounded_claims": 0,
+  "tests_passed": 8
+}

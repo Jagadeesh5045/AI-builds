@@ -1,0 +1,5 @@
+data/*.db
+data/*.csv
+!data/sample_payments.csv
+__pycache__/
+.pytest_cache/
