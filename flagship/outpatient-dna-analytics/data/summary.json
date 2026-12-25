@@ -1,0 +1,248 @@
+{
+  "raw_rows": 10575,
+  "quarantined_rows": 75,
+  "quarantine_by_defect": {
+    "duplicate_appointment_id": 15,
+    "invalid_appointment_date": 15,
+    "missing_patient_id": 15,
+    "negative_lead_time": 15,
+    "unknown_specialty": 15
+  },
+  "warehouse_rows": 10500,
+  "analytics": {
+    "overall": {
+      "appointments": 10500,
+      "dna_count": 1599,
+      "dna_rate_pct": 15.2
+    },
+    "by_specialty": [
+      {
+        "segment": "orthopaedics",
+        "appointments": 1674,
+        "dna_count": 316,
+        "dna_rate_pct": 18.9
+      },
+      {
+        "segment": "ent",
+        "appointments": 1133,
+        "dna_count": 203,
+        "dna_rate_pct": 17.9
+      },
+      {
+        "segment": "dermatology",
+        "appointments": 1596,
+        "dna_count": 257,
+        "dna_rate_pct": 16.1
+      },
+      {
+        "segment": "gastroenterology",
+        "appointments": 1173,
+        "dna_count": 175,
+        "dna_rate_pct": 14.9
+      },
+      {
+        "segment": "rheumatology",
+        "appointments": 814,
+        "dna_count": 114,
+        "dna_rate_pct": 14.0
+      },
+      {
+        "segment": "diabetes",
+        "appointments": 1036,
+        "dna_count": 139,
+        "dna_rate_pct": 13.4
+      },
+      {
+        "segment": "cardiology",
+        "appointments": 1699,
+        "dna_count": 222,
+        "dna_rate_pct": 13.1
+      },
+      {
+        "segment": "ophthalmology",
+        "appointments": 1375,
+        "dna_count": 173,
+        "dna_rate_pct": 12.6
+      }
+    ],
+    "by_reminder": [
+      {
+        "segment": "none",
+        "appointments": 2244,
+        "dna_count": 445,
+        "dna_rate_pct": 19.8
+      },
+      {
+        "segment": "letter",
+        "appointments": 2001,
+        "dna_count": 305,
+        "dna_rate_pct": 15.2
+      },
+      {
+        "segment": "sms",
+        "appointments": 5051,
+        "dna_count": 707,
+        "dna_rate_pct": 14.0
+      },
+      {
+        "segment": "phone",
+        "appointments": 1204,
+        "dna_count": 142,
+        "dna_rate_pct": 11.8
+      }
+    ],
+    "by_lead_time_band": [
+      {
+        "segment": "0-7 days",
+        "appointments": 346,
+        "dna_count": 43,
+        "dna_rate_pct": 12.4
+      },
+      {
+        "segment": "8-14 days",
+        "appointments": 1415,
+        "dna_count": 172,
+        "dna_rate_pct": 12.2
+      },
+      {
+        "segment": "15-30 days",
+        "appointments": 3650,
+        "dna_count": 517,
+        "dna_rate_pct": 14.2
+      },
+      {
+        "segment": "31-60 days",
+        "appointments": 3288,
+        "dna_count": 529,
+        "dna_rate_pct": 16.1
+      },
+      {
+        "segment": "61+ days",
+        "appointments": 1801,
+        "dna_count": 338,
+        "dna_rate_pct": 18.8
+      }
+    ],
+    "by_previous_dnas": [
+      {
+        "segment": "0",
+        "appointments": 6512,
+        "dna_count": 592,
+        "dna_rate_pct": 9.1
+      },
+      {
+        "segment": "1",
+        "appointments": 2134,
+        "dna_count": 322,
+        "dna_rate_pct": 15.1
+      },
+      {
+        "segment": "2",
+        "appointments": 913,
+        "dna_count": 231,
+        "dna_rate_pct": 25.3
+      },
+      {
+        "segment": "3 or more",
+        "appointments": 941,
+        "dna_count": 454,
+        "dna_rate_pct": 48.2
+      }
+    ],
+    "by_deprivation": [
+      {
+        "segment": 1,
+        "appointments": 2502,
+        "dna_count": 486,
+        "dna_rate_pct": 19.4
+      },
+      {
+        "segment": 2,
+        "appointments": 2337,
+        "dna_count": 391,
+        "dna_rate_pct": 16.7
+      },
+      {
+        "segment": 3,
+        "appointments": 2053,
+        "dna_count": 279,
+        "dna_rate_pct": 13.6
+      },
+      {
+        "segment": 4,
+        "appointments": 1917,
+        "dna_count": 258,
+        "dna_rate_pct": 13.5
+      },
+      {
+        "segment": 5,
+        "appointments": 1691,
+        "dna_count": 185,
+        "dna_rate_pct": 10.9
+      }
+    ],
+    "by_session": [
+      {
+        "segment": "evening",
+        "appointments": 1588,
+        "dna_count": 299,
+        "dna_rate_pct": 18.8
+      },
+      {
+        "segment": "afternoon",
+        "appointments": 4239,
+        "dna_count": 633,
+        "dna_rate_pct": 14.9
+      },
+      {
+        "segment": "morning",
+        "appointments": 4673,
+        "dna_count": 667,
+        "dna_rate_pct": 14.3
+      }
+    ],
+    "wasted_capacity": {
+      "wasted_slots": 1599,
+      "slot_minutes_assumption": 20,
+      "wasted_hours": 533.0
+    }
+  },
+  "model": {
+    "train_size": 8400,
+    "test_size": 2100,
+    "test_dna_count": 320,
+    "roc_auc": 0.698,
+    "top_decile_size": 210,
+    "top_decile_dna_count": 92,
+    "top_decile_capture_pct": 28.8,
+    "top_decile_dna_rate_pct": 43.8,
+    "top_features": [
+      {
+        "feature": "previous_dnas",
+        "importance": 0.1324
+      },
+      {
+        "feature": "deprivation_quintile",
+        "importance": 0.0187
+      },
+      {
+        "feature": "lead_time_days",
+        "importance": 0.0143
+      },
+      {
+        "feature": "distance_km",
+        "importance": 0.0119
+      },
+      {
+        "feature": "specialty_rheumatology",
+        "importance": 0.0087
+      }
+    ]
+  },
+  "briefing_claims": 11,
+  "briefing_verification": {
+    "numbers_checked": 27,
+    "ungrounded_count": 0,
+    "ungrounded_values": []
+  }
+}
